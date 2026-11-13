@@ -1,0 +1,50 @@
+{
+  "advance": 480.0,
+  "anchors": [],
+  "background": null,
+  "components": [
+    {
+      "base": "period.high",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        -62.0,
+        0.0
+      ]
+    },
+    {
+      "base": "period",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        98.0,
+        0.0
+      ]
+    },
+    {
+      "base": "period",
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        258.0,
+        0.0
+      ]
+    }
+  ],
+  "contours": [],
+  "guides": [],
+  "hints": [],
+  "kernLeftGroup": null,
+  "kernRightGroup": null,
+  "name": "uni2026.high",
+  "skipExport": false,
+  "sourceAnchors": [],
+  "sourceId": null,
+  "unicodes": []
+}

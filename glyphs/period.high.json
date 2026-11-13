@@ -1,0 +1,100 @@
+{
+  "advance": 278.0,
+  "anchors": [
+    {
+      "name": "entry",
+      "x": -2.0,
+      "y": 138.0
+    }
+  ],
+  "background": null,
+  "components": [],
+  "contours": [
+    {
+      "closed": true,
+      "points": [
+        {
+          "kind": "curve",
+          "smooth": false,
+          "x": 80.0,
+          "y": 13.0
+        },
+        {
+          "kind": "offcurve",
+          "smooth": false,
+          "x": 94.0,
+          "y": -17.0
+        },
+        {
+          "kind": "offcurve",
+          "smooth": false,
+          "x": 119.0,
+          "y": -32.0
+        },
+        {
+          "kind": "curve",
+          "smooth": true,
+          "x": 141.0,
+          "y": -32.0
+        },
+        {
+          "kind": "offcurve",
+          "smooth": false,
+          "x": 164.0,
+          "y": -32.0
+        },
+        {
+          "kind": "offcurve",
+          "smooth": false,
+          "x": 184.0,
+          "y": -17.0
+        },
+        {
+          "kind": "curve",
+          "smooth": false,
+          "x": 187.0,
+          "y": 13.0
+        },
+        {
+          "kind": "offcurve",
+          "smooth": false,
+          "x": 187.0,
+          "y": 13.0
+        },
+        {
+          "kind": "offcurve",
+          "smooth": false,
+          "x": 160.0,
+          "y": 21.0
+        },
+        {
+          "kind": "curve",
+          "smooth": true,
+          "x": 129.0,
+          "y": 21.0
+        },
+        {
+          "kind": "offcurve",
+          "smooth": false,
+          "x": 113.0,
+          "y": 21.0
+        },
+        {
+          "kind": "offcurve",
+          "smooth": false,
+          "x": 96.0,
+          "y": 19.0
+        }
+      ]
+    }
+  ],
+  "guides": [],
+  "hints": [],
+  "kernLeftGroup": null,
+  "kernRightGroup": null,
+  "name": "period.high",
+  "skipExport": false,
+  "sourceAnchors": [],
+  "sourceId": null,
+  "unicodes": []
+}

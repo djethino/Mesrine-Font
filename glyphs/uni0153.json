@@ -5,6 +5,11 @@
       "name": "exit",
       "x": 987.0,
       "y": 6.0
+    },
+    {
+      "name": "entry",
+      "x": 79.0,
+      "y": 10.0
     }
   ],
   "background": null,

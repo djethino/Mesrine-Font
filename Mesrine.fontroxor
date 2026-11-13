@@ -9,7 +9,7 @@
       "masters": [],
       "rules": []
     },
-    "features": "\n\nfeature calt {\n    sub [H zero o uni00F4 b o.high uni00F4.high] u' by u.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] r' by r.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] h' by h.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] e' by e.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] x' by x.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] s' by s.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] n' by n.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00E9' by uni00E9.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00E8' by uni00E8.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00EA' by uni00EA.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00EB' by uni00EB.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00F9' by uni00F9.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00FB' by uni00FB.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00FC' by uni00FC.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] p' by p.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00F4' by uni00F4.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] o' by o.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni0131' by uni0131.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00EE' by uni00EE.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00EF' by uni00EF.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] i' by i.high;\n} calt;\n",
+    "features": "\n\nfeature calt {\n    sub [H zero o uni00F4 b o.high uni00F4.high] u' by u.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] r' by r.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] h' by h.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] e' by e.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] x' by x.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] s' by s.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] n' by n.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00E9' by uni00E9.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00E8' by uni00E8.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00EA' by uni00EA.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00EB' by uni00EB.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00F9' by uni00F9.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00FB' by uni00FB.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00FC' by uni00FC.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] p' by p.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00F4' by uni00F4.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] o' by o.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni0131' by uni0131.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00EE' by uni00EE.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni00EF' by uni00EF.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] i' by i.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] period' by period.high;\n    sub [H zero o uni00F4 b o.high uni00F4.high] uni2026' by uni2026.high;\n} calt;\n",
     "glyphs": [],
     "info": {
       "ascender": 800.0,
@@ -118,65 +118,118 @@
           "language": "en"
         },
         "preview": {
-          "custom": {
-            "h": 800,
-            "unit": "px",
-            "w": 1200
-          },
-          "direction": "auto",
-          "features": {},
-          "format": "a4",
-          "frame": {
-            "w": 702,
-            "x": 67,
-            "y": 224
-          },
-          "ground": "image",
-          "language": "",
-          "lineHeight": 1.4,
-          "mode": "text",
-          "morph": "C:\\Users\\ninej\\Downloads\\chopin_script\\ChopinScript.otf",
-          "motion": {
-            "stagger": 0,
-            "tracks": [
-              {
-                "id": "block:write",
-                "keys": [
+          "blocks": [
+            {
+              "direction": "auto",
+              "features": {},
+              "id": 0,
+              "lineHeight": 1.4,
+              "motion": {
+                "stagger": 0,
+                "tracks": [
                   {
-                    "ease": "linear",
-                    "t": 0,
-                    "v": 0
+                    "id": "block:write",
+                    "keys": [
+                      {
+                        "ease": "linear",
+                        "t": 0,
+                        "v": 0
+                      },
+                      {
+                        "ease": "ease",
+                        "t": 10.1,
+                        "v": 100
+                      }
+                    ]
                   },
                   {
-                    "ease": "ease",
-                    "t": 30.1,
-                    "v": 100
+                    "id": "morph",
+                    "keys": [
+                      {
+                        "ease": "ease",
+                        "t": 10.2,
+                        "v": 0
+                      },
+                      {
+                        "ease": "ease",
+                        "t": 12.6,
+                        "v": 100
+                      }
+                    ]
                   }
                 ]
               },
-              {
-                "id": "morph",
-                "keys": [
+              "r": 0,
+              "size": 17,
+              "text": "Mais cela me laisse froid.  Je ne suis pas né\npour faire mais pour être ce que  je suis.\n",
+              "w": 568,
+              "x": 50,
+              "y": 34
+            },
+            {
+              "direction": "auto",
+              "features": {},
+              "id": 1,
+              "lineHeight": 1.4,
+              "motion": {
+                "order": "start",
+                "preset": "appear",
+                "stagger": 0.06,
+                "tracks": [
                   {
-                    "ease": "ease",
-                    "t": 30.1,
-                    "v": 0
+                    "id": "block:opacity",
+                    "keys": [
+                      {
+                        "ease": "out",
+                        "t": 12.6,
+                        "v": 0
+                      },
+                      {
+                        "ease": "ease",
+                        "t": 18.6,
+                        "v": 100
+                      }
+                    ]
                   },
                   {
-                    "ease": "ease",
-                    "t": 42.5,
-                    "v": 100
+                    "id": "block:dy",
+                    "keys": [
+                      {
+                        "ease": "out",
+                        "t": 12.6,
+                        "v": 11.6
+                      },
+                      {
+                        "ease": "ease",
+                        "t": 18.6,
+                        "v": 0
+                      }
+                    ]
                   }
                 ]
-              }
-            ]
+              },
+              "r": -9.6,
+              "size": 29,
+              "text": "Mesrine",
+              "w": 180,
+              "x": 70,
+              "y": 129
+            }
+          ],
+          "custom": {
+            "h": 196,
+            "unit": "px",
+            "w": 649
           },
+          "format": "custom",
+          "ground": "light",
+          "language": "",
+          "mode": "animation",
+          "morph": "C:\\Users\\ninej\\Downloads\\chopin_script\\ChopinScript.otf",
           "rotated": false,
-          "size": 13,
-          "text": "question  d' argent - - même  si la   proposition est\nplus  forte  et cela   par principe .  Peut -être cherche-\n- ra - t-il  à  crouler    mon  bouquin .    mais  cela\nme  laisse   froid .  je  ne suis   pas né  pour  faire\nmais  pour  être  ce que  je suis (.)\n",
           "timeline": {
-            "duration": 45,
-            "repeat": "loop"
+            "duration": 20,
+            "repeat": "once"
           },
           "wrap": true
         }
@@ -2052,7 +2105,9 @@
     "uni0131.high.json",
     "uni00E_E_.high.json",
     "uni00E_F_.high.json",
-    "i.high.json"
+    "i.high.json",
+    "period.high.json",
+    "uni2026.high.json"
   ],
   "masterGlyphFiles": [],
   "versions": []
